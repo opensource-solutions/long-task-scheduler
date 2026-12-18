@@ -1,0 +1,27 @@
+{
+  "name": "long-task-scheduler",
+  "version": "0.0.1",
+  "description": "Scheduler for long-running tasks",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node tests/index.js"
+  },
+  "keywords": [
+    "scheduler",
+    "task",
+    "long-task",
+    "unit-of-work"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.5"
+  }
+}

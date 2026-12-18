@@ -1,0 +1,10 @@
+.tmp/
+.vscode/
+.examples/
+node_modules/
+*.0
+*.1
+*.2
+*.new
+*.old
+*.bak
